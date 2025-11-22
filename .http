@@ -1,0 +1,48 @@
+@localhost = http://localhost:3333
+
+### Find all players
+GET {{localhost}}/api/players
+
+### Find all Clubs
+GET {{localhost}}/api/clubs
+
+### Find player by id
+GET {{localhost}}/api/players/1
+
+### Criar jogador
+POST {{localhost}}/api/players
+Content-Type: application/json
+
+{
+  "id": 11,
+  "name": "Neymar Jr",
+  "club": "Santos",
+  "nationality": "Brazilian",
+  "position": "LW",
+  "statistics": {
+    "Overall": 89,
+    "Pace": 91,
+    "Shooting": 85,
+    "Passing": 87,
+    "Dribbling": 94,
+    "Defending": 37,
+    "Physical": 59
+  }
+}
+
+### Deletando player
+DELETE {{localhost}}/api/players/11
+
+### Atualizar estatísticas do jogador
+PATCH {{localhost}}/api/players/1
+Content-Type: application/json
+
+{
+  "Overall": 99,
+  "Pace": 99,
+  "Shooting": 99,
+  "Passing": 99,
+  "Dribbling": 99,
+  "Defending": 99,
+  "Physical": 99
+}
